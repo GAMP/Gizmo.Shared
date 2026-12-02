@@ -18,6 +18,10 @@ namespace Gizmo.Server.Options
         public const int WelcomeLabelMaxLength = 40;
         public const int WelcomeSloganLineMaxLength = 60;
         public const int WelcomeDescriptionMaxLength = 240;
+        public const int AboutItemsMaxCount = 20;
+        public const int AboutItemTitleMaxLength = 60;
+        public const int AboutItemUrlMaxLength = 2048;
+        public const int AboutItemTextMaxLength = 10000;
 
         /// <summary>
         /// Gets mobile app logo image id.
@@ -83,6 +87,7 @@ namespace Gizmo.Server.Options
         /// Gets the ordered About items as JSON.
         /// </summary>
         [Name("About items")]
+        [ExtendedDescription("Specifies the ordered items of the mobile app About screen")]
         [StoreOptionKey("ABOUT_ITEMS")]
         [DefaultValue(null)]
         [CustomValidation(typeof(MobileOptions), nameof(ValidateAboutItems))]
@@ -91,7 +96,8 @@ namespace Gizmo.Server.Options
 
         public static ValidationResult? ValidateAboutItems(string? value) =>
             TryReadAboutItems(value, out _) ? ValidationResult.Success :
-                new ValidationResult("About items must have a title, a built-in icon and either text or an absolute HTTP or HTTPS link.");
+                new ValidationResult($"About items must be at most {AboutItemsMaxCount}, each with a title of at most {AboutItemTitleMaxLength} characters, " +
+                    $"an optional icon image and either text of at most {AboutItemTextMaxLength} characters or an absolute HTTP or HTTPS link of at most {AboutItemUrlMaxLength} characters.");
 
         public static bool TryReadAboutItems(string? value, out AboutItem[] items)
         {
@@ -102,7 +108,7 @@ namespace Gizmo.Server.Options
             try
             {
                 var parsed = JsonSerializer.Deserialize<AboutItem[]>(value);
-                if (parsed == null || parsed.Any(item => !IsValidAboutItem(item)))
+                if (parsed == null || parsed.Length > AboutItemsMaxCount || parsed.Any(item => !IsValidAboutItem(item)))
                     return false;
 
                 items = parsed;
@@ -116,13 +122,15 @@ namespace Gizmo.Server.Options
 
         private static bool IsValidAboutItem(AboutItem? item)
         {
-            if (item == null || string.IsNullOrWhiteSpace(item.Title) ||
-                item.Icon is not (AboutItem.DocumentIcon or AboutItem.LinkIcon))
+            // Icon is kept for items saved before IconImageId; new items leave it null
+            if (item == null || string.IsNullOrWhiteSpace(item.Title) || item.Title.Length > AboutItemTitleMaxLength ||
+                item.Icon is not (null or AboutItem.DocumentIcon or AboutItem.LinkIcon) || item.IconImageId <= 0)
                 return false;
 
             var hasLink = !string.IsNullOrWhiteSpace(item.Url);
             var hasText = !string.IsNullOrWhiteSpace(item.Text);
             return hasLink != hasText &&
+                (item.Url?.Length ?? 0) <= AboutItemUrlMaxLength && (item.Text?.Length ?? 0) <= AboutItemTextMaxLength &&
                 (!hasLink || Uri.TryCreate(item.Url, UriKind.Absolute, out var uri) &&
                     (uri.Scheme == Uri.UriSchemeHttp || uri.Scheme == Uri.UriSchemeHttps));
         }
@@ -134,7 +142,12 @@ namespace Gizmo.Server.Options
 
             public string Title { get; init; } = string.Empty;
 
-            public string Icon { get; init; } = DocumentIcon;
+            public string? Icon { get; init; }
+
+            /// <summary>
+            /// File image ID of the icon uploaded by the operator (SVG or PNG); null shows the built-in icon of the item kind.
+            /// </summary>
+            public int? IconImageId { get; init; }
 
             public string? Url { get; init; }
 
