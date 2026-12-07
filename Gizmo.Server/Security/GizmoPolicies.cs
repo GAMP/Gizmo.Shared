@@ -82,7 +82,7 @@ namespace Gizmo.Server.Security
         /// <summary>
         /// Sale withdraw permission.
         /// </summary>
-        [PolicyDescription("Sale", "Withdraw", GizmoPolicyGroups.Sales, [Sale], nameof(Resources.GIZMO_POLICY_SALE_WITHDRAW_NAME), nameof(Resources.GIZMO_POLICY_SALE_WITHDRAW_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
+        [PolicyDescription("Sale", "Withdraw", GizmoPolicyGroups.Sales, [Sale], nameof(Resources.GIZMO_POLICY_SALE_WITHDRAW_NAME), nameof(Resources.GIZMO_POLICY_SALE_WITHDRAW_DESCRIPTION), [GizmoPolicySet.Owner])]
         Withdraw,
 
         /// <summary>

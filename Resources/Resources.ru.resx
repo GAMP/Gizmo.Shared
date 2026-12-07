@@ -407,10 +407,10 @@
     <value>Аннулирование счетов за закрытую смену</value> 
   </data> 
   <data name="GIZMO_POLICY_SALE_VOID_DEPOSIT_DESCRIPTION" xml:space="preserve"> 
-    <value>Предоставляет доступ к отменённым депозитам, позволяя пользователю отменять или обращать вспять операции по депозитам.</value> 
+    <value>Предоставляет доступ к аннулированным депозитам, позволяя пользователю аннулировать или обращать вспять операции по депозитам.</value> 
   </data> 
   <data name="GIZMO_POLICY_SALE_VOID_DEPOSIT_NAME" xml:space="preserve"> 
-    <value>Отмена депозита</value> 
+    <value>Аннулирование депозита</value> 
   </data> 
   <data name="GIZMO_POLICY_SALE_VOID_INVOICE_DESCRIPTION" xml:space="preserve"> 
     <value>Предоставляет доступ к аннулированным счетам, позволяя пользователю отменять или аннулировать выставленные счета.</value> 
