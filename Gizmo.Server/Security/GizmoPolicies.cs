@@ -530,6 +530,13 @@ namespace Gizmo.Server.Security
         [PolicyDescription("User", "AccessStats", GizmoPolicyGroups.User, nameof(Resources.GIZMO_POLICY_USER_VIEW_STATS_NAME), nameof(Resources.GIZMO_POLICY_USER_VIEW_STATS_DESCRIPTION), [GizmoPolicySet.Manager, GizmoPolicySet.Marketer, GizmoPolicySet.Owner])]
         UserAccessStats,
 
+        /// <summary>
+        /// Access verification codes tab permission.
+        /// </summary>
+        [PolicyDescription("User", "AccessVerificationCodes", GizmoPolicyGroups.User, nameof(Resources.GIZMO_POLICY_USER_ACCESS_VERIFICATION_CODES_NAME), nameof(Resources.GIZMO_POLICY_USER_ACCESS_VERIFICATION_CODES_DESCRIPTION),
+            [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Technician, GizmoPolicySet.Marketer, GizmoPolicySet.Owner])]
+        UserAccessVerificationCodes,
+
         #endregion
 
         #region LOG

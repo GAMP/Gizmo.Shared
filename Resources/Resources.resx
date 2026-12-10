@@ -944,6 +944,12 @@
   <data name="GIZMO_POLICY_STOCK_VIEW_TRANSACTIONS_NAME" xml:space="preserve">
     <value>View transactions</value>
   </data>
+  <data name="GIZMO_POLICY_USER_ACCESS_VERIFICATION_CODES_DESCRIPTION" xml:space="preserve">
+    <value>Grants access to the verification codes tab enabling the user to view recently dispatched verification codes</value>
+  </data>
+  <data name="GIZMO_POLICY_USER_ACCESS_VERIFICATION_CODES_NAME" xml:space="preserve">
+    <value>Access verification codes tab</value>
+  </data>
   <data name="GIZMO_POLICY_USER_BAN_DESCRIPTION" xml:space="preserve">
     <value>Grants access to ban users enabling the user to restrict account access for specific users</value>
   </data>

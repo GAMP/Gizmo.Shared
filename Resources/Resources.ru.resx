@@ -493,6 +493,12 @@
   <data name="GIZMO_POLICY_STOCK_VIEW_TRANSACTIONS_NAME" xml:space="preserve"> 
     <value>Просмотр транзакций</value> 
   </data> 
+  <data name="GIZMO_POLICY_USER_ACCESS_VERIFICATION_CODES_DESCRIPTION" xml:space="preserve"> 
+    <value>Предоставляет доступ к вкладке "Коды подтверждения", позволяя пользователю просматривать недавно отправленные коды подтверждения.</value> 
+  </data> 
+  <data name="GIZMO_POLICY_USER_ACCESS_VERIFICATION_CODES_NAME" xml:space="preserve"> 
+    <value>Доступ к вкладке "Коды подтверждения"</value> 
+  </data> 
   <data name="GIZMO_POLICY_USER_BAN_DESCRIPTION" xml:space="preserve"> 
     <value>Предоставляет доступ к забанению пользователей, позволяя пользователю ограничить доступ к учетной записи для определенных пользователей.</value> 
   </data> 
