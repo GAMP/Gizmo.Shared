@@ -66,6 +66,20 @@ namespace Gizmo.Extensibility
         public static readonly Guid FlashCall = Guid.Parse("6B3D9E47-8A2C-4F15-9D6B-4E8A1C5F2D73");
 
         /// <summary>
+        /// The integration can deliver a numeric verification code to the Telegram account
+        /// associated with a phone number.
+        /// </summary>
+        /// <seealso cref="Gizmo.SmsProviders.ITelegramCodeProvider"/>
+        public static readonly Guid TelegramCode = Guid.Parse("D03EA75C-2E09-44A4-9814-855B1AB4BBB1");
+
+        /// <summary>
+        /// The integration can deliver a verification code by a voice call
+        /// in which a speech synthesizer reads the code out.
+        /// </summary>
+        /// <seealso cref="Gizmo.SmsProviders.IVoiceCodeProvider"/>
+        public static readonly Guid VoiceCode = Guid.Parse("1D9FCAEB-401B-4699-BBCA-6ECE1BC99406");
+
+        /// <summary>
         /// The integration can send email messages composed by the system.
         /// </summary>
         /// <seealso cref="Gizmo.Server.Extensibility.IEmailSendHandler"/>
@@ -75,8 +89,15 @@ namespace Gizmo.Extensibility
         /// The integration can verify a user by an incoming call — the user calls a
         /// provider-supplied phone number to prove possession of their phone.
         /// </summary>
-        /// <seealso cref="Gizmo.Server.Extensibility.IWaitCallHandler"/>
+        /// <seealso cref="Gizmo.SmsProviders.IWaitCallProvider"/>
         public static readonly Guid WaitCall = Guid.Parse("8D5F3B29-6E4A-4C71-9B2D-5A8E1F6C4D93");
+
+        /// <summary>
+        /// The integration can verify a user by a push confirmation request — the user
+        /// confirms the request shown on their phone to prove possession of it.
+        /// </summary>
+        /// <seealso cref="Gizmo.SmsProviders.IPushConfirmProvider"/>
+        public static readonly Guid PushConfirm = Guid.Parse("64CEA9D1-C478-4783-9AA7-ACB22EE2ADC4");
 
         /// <summary>
         /// The integration provides AI models for the built-in conversations.
