@@ -1933,4 +1933,22 @@
   <data name="LOGIN_ROTATOR_TRANSITION_SEQUENTIAL" xml:space="preserve">
     <value>In sequence</value>
   </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_NAME" xml:space="preserve">
+    <value>Παραγγελίες</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
+    <value>Δικαιώματα για το μενού Παραγγελίες.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_NAME" xml:space="preserve">
+    <value>Προβολή όλων των παραγγελιών</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION" xml:space="preserve">
+    <value>Παρέχει πρόσβαση στο μενού Παραγγελίες και σε όλες τις παραγγελίες του, συμπεριλαμβανομένων των πληρωμένων.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_NAME" xml:space="preserve">
+    <value>Προβολή πληρωμένων παραγγελιών</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION" xml:space="preserve">
+    <value>Παρέχει πρόσβαση στο μενού Παραγγελίες και μόνο στις πληρωμένες παραγγελίες του.</value>
+  </data>
 </root>

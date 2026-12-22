@@ -822,4 +822,22 @@
   <data name="LOGIN_ROTATOR_TRANSITION_SEQUENTIAL" xml:space="preserve">
     <value>In sequence</value>
   </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_NAME" xml:space="preserve">
+    <value>Tilaukset</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
+    <value>Tilaukset-valikon oikeudet.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_NAME" xml:space="preserve">
+    <value>Näytä kaikki tilaukset</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION" xml:space="preserve">
+    <value>Antaa pääsyn Tilaukset-valikkoon ja kaikkiin sen tilauksiin, myös maksettuihin.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_NAME" xml:space="preserve">
+    <value>Näytä maksetut tilaukset</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION" xml:space="preserve">
+    <value>Antaa pääsyn Tilaukset-valikkoon ja vain sen maksettuihin tilauksiin.</value>
+  </data>
 </root>

@@ -822,4 +822,22 @@
   <data name="LOGIN_ROTATOR_TRANSITION_SEQUENTIAL" xml:space="preserve">
     <value>In sequence</value>
   </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_NAME" xml:space="preserve">
+    <value>Ordrer</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
+    <value>Tilladelser til menuen Ordrer.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_NAME" xml:space="preserve">
+    <value>Se alle ordrer</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION" xml:space="preserve">
+    <value>Giver adgang til menuen Ordrer og til alle ordrer i den, inklusive betalte ordrer.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_NAME" xml:space="preserve">
+    <value>Se betalte ordrer</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION" xml:space="preserve">
+    <value>Giver adgang til menuen Ordrer og kun til betalte ordrer i den.</value>
+  </data>
 </root>
