@@ -1938,4 +1938,46 @@
   <data name="LOGIN_ROTATOR_TRANSITION_SEQUENTIAL" xml:space="preserve">
     <value>In sequence</value>
   </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_NAME" xml:space="preserve">
+    <value>Orders</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
+    <value>Permissions for client orders: the Orders menu and order actions.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_NAME" xml:space="preserve">
+    <value>Orders menu</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_DESCRIPTION" xml:space="preserve">
+    <value>Grants access to the Orders menu.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_ACCEPT_NAME" xml:space="preserve">
+    <value>Accept orders</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_ACCEPT_DESCRIPTION" xml:space="preserve">
+    <value>Allows accepting new client orders.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_PAY_NAME" xml:space="preserve">
+    <value>Pay orders</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_PAY_DESCRIPTION" xml:space="preserve">
+    <value>Allows taking payment for an order and settling an order without payment when nothing is due.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_REJECT_NAME" xml:space="preserve">
+    <value>Reject orders</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_REJECT_DESCRIPTION" xml:space="preserve">
+    <value>Allows rejecting client orders.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_PROCESS_NAME" xml:space="preserve">
+    <value>Work with orders</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_PROCESS_DESCRIPTION" xml:space="preserve">
+    <value>Allows scanning product marks, marking orders and items as delivered and completing orders.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_REFUND_NAME" xml:space="preserve">
+    <value>Cancel orders (refund)</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_REFUND_DESCRIPTION" xml:space="preserve">
+    <value>Allows cancelling a paid client order with a refund. The void invoices permission is also required.</value>
+  </data>
 </root>

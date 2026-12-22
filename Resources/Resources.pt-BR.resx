@@ -1931,4 +1931,46 @@
   <data name="LOGIN_ROTATOR_TRANSITION_SEQUENTIAL" xml:space="preserve">
     <value>In sequence</value>
   </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_NAME" xml:space="preserve">
+    <value>Pedidos</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
+    <value>Permissões para pedidos de clientes: o menu Pedidos e as ações sobre pedidos.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_NAME" xml:space="preserve">
+    <value>Menu Pedidos</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_DESCRIPTION" xml:space="preserve">
+    <value>Concede acesso ao menu Pedidos.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_ACCEPT_NAME" xml:space="preserve">
+    <value>Aceitar pedidos</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_ACCEPT_DESCRIPTION" xml:space="preserve">
+    <value>Permite aceitar novos pedidos de clientes.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_PAY_NAME" xml:space="preserve">
+    <value>Pagar pedidos</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_PAY_DESCRIPTION" xml:space="preserve">
+    <value>Permite receber o pagamento de um pedido e liquidar um pedido sem pagamento quando não há valor devido.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_REJECT_NAME" xml:space="preserve">
+    <value>Recusar pedidos</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_REJECT_DESCRIPTION" xml:space="preserve">
+    <value>Permite recusar pedidos de clientes.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_PROCESS_NAME" xml:space="preserve">
+    <value>Trabalhar com pedidos</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_PROCESS_DESCRIPTION" xml:space="preserve">
+    <value>Permite ler marcações de produtos, marcar pedidos e itens como entregues e concluir pedidos.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_REFUND_NAME" xml:space="preserve">
+    <value>Cancelar pedidos (reembolso)</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_REFUND_DESCRIPTION" xml:space="preserve">
+    <value>Permite cancelar um pedido pago de um cliente com reembolso. Também é necessária a permissão para anular faturas.</value>
+  </data>
 </root>

@@ -145,5 +145,11 @@ namespace Gizmo.Server.Security
         [Name("", nameof(Resources.GIZMO_POLICY_GROUP_PRODUCT_GROUPS_NAME))]
         [ExtendedDescription("", nameof(Resources.GIZMO_POLICY_GROUP_PRODUCT_GROUPS_DESCRIPTION))]
         ProductGroups,
+
+        // no root policy, the orders menu and each order action are granted independently
+        [PolicyGroup()]
+        [Name("", nameof(Resources.GIZMO_POLICY_GROUP_ORDERS_NAME))]
+        [ExtendedDescription("", nameof(Resources.GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION))]
+        Orders,
     }
 }
