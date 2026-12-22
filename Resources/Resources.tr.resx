@@ -2292,42 +2292,18 @@
     <value>Siparişler</value>
   </data>
   <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
-    <value>Müşteri siparişleri için izinler: Siparişler menüsü ve sipariş işlemleri.</value>
+    <value>Siparişler menüsü için izinler.</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_NAME" xml:space="preserve">
-    <value>Siparişler menüsü</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_NAME" xml:space="preserve">
+    <value>Tüm siparişleri görüntüle</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_DESCRIPTION" xml:space="preserve">
-    <value>Siparişler menüsüne erişim sağlar.</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION" xml:space="preserve">
+    <value>Siparişler menüsüne ve ödenmiş olanlar dahil içindeki tüm siparişlere erişim sağlar.</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_ACCEPT_NAME" xml:space="preserve">
-    <value>Siparişleri kabul et</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_NAME" xml:space="preserve">
+    <value>Ödenmiş siparişleri görüntüle</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_ACCEPT_DESCRIPTION" xml:space="preserve">
-    <value>Yeni müşteri siparişlerinin kabul edilmesine izin verir.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PAY_NAME" xml:space="preserve">
-    <value>Siparişleri öde</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PAY_DESCRIPTION" xml:space="preserve">
-    <value>Bir sipariş için ödeme alınmasına ve ödenecek tutar olmadığında siparişin ödemesiz kapatılmasına izin verir.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REJECT_NAME" xml:space="preserve">
-    <value>Siparişleri reddet</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REJECT_DESCRIPTION" xml:space="preserve">
-    <value>Müşteri siparişlerinin reddedilmesine izin verir.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PROCESS_NAME" xml:space="preserve">
-    <value>Siparişlerle çalışma</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PROCESS_DESCRIPTION" xml:space="preserve">
-    <value>Ürün işaretlerinin taranmasına, siparişlerin ve ürünlerin teslim edildi olarak işaretlenmesine ve siparişlerin tamamlanmasına izin verir.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REFUND_NAME" xml:space="preserve">
-    <value>Siparişleri iptal et (iade)</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REFUND_DESCRIPTION" xml:space="preserve">
-    <value>Ödenmiş bir müşteri siparişinin iadeyle iptal edilmesine izin verir. Faturaları iptal etme izni de gereklidir.</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION" xml:space="preserve">
+    <value>Siparişler menüsüne ve yalnızca içindeki ödenmiş siparişlere erişim sağlar.</value>
   </data>
 </root>

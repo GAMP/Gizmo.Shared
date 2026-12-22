@@ -2258,42 +2258,18 @@
     <value>الطلبات</value>
   </data>
   <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
-    <value>أذونات طلبات العملاء: قائمة الطلبات والإجراءات على الطلبات.</value>
+    <value>أذونات قائمة الطلبات.</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_NAME" xml:space="preserve">
-    <value>قائمة الطلبات</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_NAME" xml:space="preserve">
+    <value>عرض جميع الطلبات</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_DESCRIPTION" xml:space="preserve">
-    <value>يمنح الوصول إلى قائمة الطلبات.</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION" xml:space="preserve">
+    <value>يمنح الوصول إلى قائمة الطلبات وإلى جميع الطلبات فيها، بما في ذلك الطلبات المدفوعة.</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_ACCEPT_NAME" xml:space="preserve">
-    <value>قبول الطلبات</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_NAME" xml:space="preserve">
+    <value>عرض الطلبات المدفوعة</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_ACCEPT_DESCRIPTION" xml:space="preserve">
-    <value>يسمح بقبول طلبات العملاء الجديدة.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PAY_NAME" xml:space="preserve">
-    <value>دفع الطلبات</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PAY_DESCRIPTION" xml:space="preserve">
-    <value>يسمح باستلام دفعة الطلب وتسوية الطلب بدون دفع عندما لا يكون هناك مبلغ مستحق.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REJECT_NAME" xml:space="preserve">
-    <value>رفض الطلبات</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REJECT_DESCRIPTION" xml:space="preserve">
-    <value>يسمح برفض طلبات العملاء.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PROCESS_NAME" xml:space="preserve">
-    <value>العمل مع الطلبات</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PROCESS_DESCRIPTION" xml:space="preserve">
-    <value>يسمح بمسح علامات المنتجات وتحديد الطلبات والعناصر كمسلَّمة وإكمال الطلبات.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REFUND_NAME" xml:space="preserve">
-    <value>إلغاء الطلبات (استرداد)</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REFUND_DESCRIPTION" xml:space="preserve">
-    <value>يسمح بإلغاء طلب عميل مدفوع مع استرداد المبلغ. يلزم أيضًا إذن إلغاء الفواتير.</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION" xml:space="preserve">
+    <value>يمنح الوصول إلى قائمة الطلبات وإلى الطلبات المدفوعة فقط فيها.</value>
   </data>
 </root>

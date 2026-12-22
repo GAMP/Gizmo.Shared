@@ -2264,42 +2264,18 @@
     <value>Заказы</value>
   </data>
   <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
-    <value>Права на клиентские заказы: раздел меню «Заказы» и действия с заказами.</value>
+    <value>Права на раздел меню «Заказы».</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_NAME" xml:space="preserve">
-    <value>Меню «Заказы»</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_NAME" xml:space="preserve">
+    <value>Просмотр всех заказов</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_DESCRIPTION" xml:space="preserve">
-    <value>Предоставляет доступ к разделу меню «Заказы».</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION" xml:space="preserve">
+    <value>Предоставляет доступ к разделу меню «Заказы» и ко всем заказам в нём, включая оплаченные.</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_ACCEPT_NAME" xml:space="preserve">
-    <value>Принять заказ</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_NAME" xml:space="preserve">
+    <value>Просмотр оплаченных заказов</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_ACCEPT_DESCRIPTION" xml:space="preserve">
-    <value>Позволяет принимать новые заказы клиентов.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PAY_NAME" xml:space="preserve">
-    <value>Оплатить заказ</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PAY_DESCRIPTION" xml:space="preserve">
-    <value>Позволяет принимать оплату заказа и проводить заказ без оплаты, если сумма к оплате равна нулю.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REJECT_NAME" xml:space="preserve">
-    <value>Отклонить заказ</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REJECT_DESCRIPTION" xml:space="preserve">
-    <value>Позволяет отклонять заказы клиентов.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PROCESS_NAME" xml:space="preserve">
-    <value>Работа с заказами</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PROCESS_DESCRIPTION" xml:space="preserve">
-    <value>Позволяет сканировать маркировку, отмечать выдачу заказа и выданные позиции и завершать заказ.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REFUND_NAME" xml:space="preserve">
-    <value>Отмена заказа (возврат)</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REFUND_DESCRIPTION" xml:space="preserve">
-    <value>Позволяет отменить оплаченный заказ клиента с возвратом средств. Также требуется право на отмену счетов.</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION" xml:space="preserve">
+    <value>Предоставляет доступ к разделу меню «Заказы» и только к оплаченным заказам в нём.</value>
   </data>
 </root>

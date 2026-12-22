@@ -838,40 +838,16 @@ namespace Gizmo.Server.Security
         #region ORDERS
 
         /// <summary>
-        /// Orders menu permission.
+        /// View all orders in the orders menu permission.
         /// </summary>
-        [PolicyDescription("Orders", "Menu", GizmoPolicyGroups.Orders, nameof(Resources.GIZMO_POLICY_ORDERS_NAME), nameof(Resources.GIZMO_POLICY_ORDERS_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
-        Orders,
+        [PolicyDescription("Orders", "ViewAll", GizmoPolicyGroups.Orders, nameof(Resources.GIZMO_POLICY_ORDERS_VIEW_ALL_NAME), nameof(Resources.GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
+        OrdersViewAll,
 
         /// <summary>
-        /// Accept orders permission.
+        /// View paid orders in the orders menu permission.
         /// </summary>
-        [PolicyDescription("Orders", "Accept", GizmoPolicyGroups.Orders, nameof(Resources.GIZMO_POLICY_ORDERS_ACCEPT_NAME), nameof(Resources.GIZMO_POLICY_ORDERS_ACCEPT_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
-        OrdersAccept,
-
-        /// <summary>
-        /// Pay orders permission.
-        /// </summary>
-        [PolicyDescription("Orders", "Pay", GizmoPolicyGroups.Orders, nameof(Resources.GIZMO_POLICY_ORDERS_PAY_NAME), nameof(Resources.GIZMO_POLICY_ORDERS_PAY_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
-        OrdersPay,
-
-        /// <summary>
-        /// Reject orders permission.
-        /// </summary>
-        [PolicyDescription("Orders", "Reject", GizmoPolicyGroups.Orders, nameof(Resources.GIZMO_POLICY_ORDERS_REJECT_NAME), nameof(Resources.GIZMO_POLICY_ORDERS_REJECT_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
-        OrdersReject,
-
-        /// <summary>
-        /// Work with orders permission (marks, delivery, completion).
-        /// </summary>
-        [PolicyDescription("Orders", "Process", GizmoPolicyGroups.Orders, nameof(Resources.GIZMO_POLICY_ORDERS_PROCESS_NAME), nameof(Resources.GIZMO_POLICY_ORDERS_PROCESS_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
-        OrdersProcess,
-
-        /// <summary>
-        /// Refund client orders permission.
-        /// </summary>
-        [PolicyDescription("Orders", "Refund", GizmoPolicyGroups.Orders, nameof(Resources.GIZMO_POLICY_ORDERS_REFUND_NAME), nameof(Resources.GIZMO_POLICY_ORDERS_REFUND_DESCRIPTION), [GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
-        OrdersRefund,
+        [PolicyDescription("Orders", "ViewPaid", GizmoPolicyGroups.Orders, nameof(Resources.GIZMO_POLICY_ORDERS_VIEW_PAID_NAME), nameof(Resources.GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
+        OrdersViewPaid,
 
         #endregion
     }

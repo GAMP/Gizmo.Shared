@@ -826,42 +826,18 @@
     <value>Ordrer</value>
   </data>
   <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
-    <value>Tilladelser til kundeordrer: menuen Ordrer og handlinger på ordrer.</value>
+    <value>Tilladelser til menuen Ordrer.</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_NAME" xml:space="preserve">
-    <value>Menuen Ordrer</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_NAME" xml:space="preserve">
+    <value>Se alle ordrer</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_DESCRIPTION" xml:space="preserve">
-    <value>Giver adgang til menuen Ordrer.</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION" xml:space="preserve">
+    <value>Giver adgang til menuen Ordrer og til alle ordrer i den, inklusive betalte ordrer.</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_ACCEPT_NAME" xml:space="preserve">
-    <value>Accepter ordrer</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_NAME" xml:space="preserve">
+    <value>Se betalte ordrer</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_ACCEPT_DESCRIPTION" xml:space="preserve">
-    <value>Tillader at acceptere nye kundeordrer.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PAY_NAME" xml:space="preserve">
-    <value>Betal ordrer</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PAY_DESCRIPTION" xml:space="preserve">
-    <value>Tillader at modtage betaling for en ordre og afregne en ordre uden betaling, når intet skal betales.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REJECT_NAME" xml:space="preserve">
-    <value>Afvis ordrer</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REJECT_DESCRIPTION" xml:space="preserve">
-    <value>Tillader at afvise kundeordrer.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PROCESS_NAME" xml:space="preserve">
-    <value>Arbejd med ordrer</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PROCESS_DESCRIPTION" xml:space="preserve">
-    <value>Tillader at scanne produktmærkninger, markere ordrer og varer som udleveret og afslutte ordrer.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REFUND_NAME" xml:space="preserve">
-    <value>Annuller ordrer (refusion)</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REFUND_DESCRIPTION" xml:space="preserve">
-    <value>Tillader at annullere en betalt kundeordre med refusion. Tilladelsen til at annullere fakturaer kræves også.</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION" xml:space="preserve">
+    <value>Giver adgang til menuen Ordrer og kun til betalte ordrer i den.</value>
   </data>
 </root>

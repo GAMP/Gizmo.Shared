@@ -826,42 +826,18 @@
     <value>Tilaukset</value>
   </data>
   <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
-    <value>Asiakastilausten oikeudet: Tilaukset-valikko ja tilausten toiminnot.</value>
+    <value>Tilaukset-valikon oikeudet.</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_NAME" xml:space="preserve">
-    <value>Tilaukset-valikko</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_NAME" xml:space="preserve">
+    <value>Näytä kaikki tilaukset</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_DESCRIPTION" xml:space="preserve">
-    <value>Antaa pääsyn Tilaukset-valikkoon.</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION" xml:space="preserve">
+    <value>Antaa pääsyn Tilaukset-valikkoon ja kaikkiin sen tilauksiin, myös maksettuihin.</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_ACCEPT_NAME" xml:space="preserve">
-    <value>Hyväksy tilauksia</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_NAME" xml:space="preserve">
+    <value>Näytä maksetut tilaukset</value>
   </data>
-  <data name="GIZMO_POLICY_ORDERS_ACCEPT_DESCRIPTION" xml:space="preserve">
-    <value>Sallii uusien asiakastilausten hyväksymisen.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PAY_NAME" xml:space="preserve">
-    <value>Maksa tilauksia</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PAY_DESCRIPTION" xml:space="preserve">
-    <value>Sallii tilauksen maksun vastaanottamisen ja tilauksen kuittaamisen ilman maksua, kun maksettavaa ei ole.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REJECT_NAME" xml:space="preserve">
-    <value>Hylkää tilauksia</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REJECT_DESCRIPTION" xml:space="preserve">
-    <value>Sallii asiakastilausten hylkäämisen.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PROCESS_NAME" xml:space="preserve">
-    <value>Tilausten käsittely</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_PROCESS_DESCRIPTION" xml:space="preserve">
-    <value>Sallii tuotemerkintöjen skannaamisen, tilausten ja tuotteiden merkitsemisen luovutetuiksi sekä tilausten päättämisen.</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REFUND_NAME" xml:space="preserve">
-    <value>Peruuta tilauksia (hyvitys)</value>
-  </data>
-  <data name="GIZMO_POLICY_ORDERS_REFUND_DESCRIPTION" xml:space="preserve">
-    <value>Sallii maksetun asiakastilauksen peruuttamisen hyvityksellä. Myös laskujen mitätöintioikeus vaaditaan.</value>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION" xml:space="preserve">
+    <value>Antaa pääsyn Tilaukset-valikkoon ja vain sen maksettuihin tilauksiin.</value>
   </data>
 </root>
