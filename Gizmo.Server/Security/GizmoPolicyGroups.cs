@@ -146,8 +146,8 @@ namespace Gizmo.Server.Security
         [ExtendedDescription("", nameof(Resources.GIZMO_POLICY_GROUP_PRODUCT_GROUPS_DESCRIPTION))]
         ProductGroups,
 
-        // no root policy, viewing all orders and viewing paid orders are granted independently
-        [PolicyGroup()]
+        // viewing paid orders is the group root, viewing all orders includes the paid ones
+        [PolicyGroup(GizmoPolicies.OrdersViewPaid)]
         [Name("", nameof(Resources.GIZMO_POLICY_GROUP_ORDERS_NAME))]
         [ExtendedDescription("", nameof(Resources.GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION))]
         Orders,

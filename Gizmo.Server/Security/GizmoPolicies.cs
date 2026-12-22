@@ -838,16 +838,16 @@ namespace Gizmo.Server.Security
         #region ORDERS
 
         /// <summary>
-        /// View all orders in the orders menu permission.
-        /// </summary>
-        [PolicyDescription("Orders", "ViewAll", GizmoPolicyGroups.Orders, nameof(Resources.GIZMO_POLICY_ORDERS_VIEW_ALL_NAME), nameof(Resources.GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
-        OrdersViewAll,
-
-        /// <summary>
         /// View paid orders in the orders menu permission.
         /// </summary>
         [PolicyDescription("Orders", "ViewPaid", GizmoPolicyGroups.Orders, nameof(Resources.GIZMO_POLICY_ORDERS_VIEW_PAID_NAME), nameof(Resources.GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
         OrdersViewPaid,
+
+        /// <summary>
+        /// View all orders in the orders menu permission.
+        /// </summary>
+        [PolicyDescription("Orders", "ViewAll", GizmoPolicyGroups.Orders, nameof(Resources.GIZMO_POLICY_ORDERS_VIEW_ALL_NAME), nameof(Resources.GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
+        OrdersViewAll,
 
         #endregion
     }
