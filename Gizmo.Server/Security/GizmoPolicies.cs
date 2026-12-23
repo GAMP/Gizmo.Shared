@@ -280,7 +280,7 @@ namespace Gizmo.Server.Security
         /// <summary>
         /// Stock adjustment (current register).
         /// </summary>
-        [PolicyDescription("Stock", "Adjustment", GizmoPolicyGroups.Stock, [Stock], nameof(Resources.GIZMO_POLICY_STOCK_ADJUSTMENT_GLOBAL_NAME), nameof(Resources.GIZMO_POLICY_STOCK_ADJUSTMENT_GLOBAL_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
+        [PolicyDescription("Stock", "Adjustment", GizmoPolicyGroups.Stock, [Stock], nameof(Resources.GIZMO_POLICY_STOCK_ADJUSTMENT_NAME), nameof(Resources.GIZMO_POLICY_STOCK_ADJUSTMENT_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
         StockAdjustment,
 
         /// <summary>
