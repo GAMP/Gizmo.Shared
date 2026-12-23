@@ -25,5 +25,12 @@ namespace Gizmo.Server.Options
         [StoreOptionKey("RESERVATIONS_MODULE")]
         [MessagePack.Key(1)]
         public bool ReservationsModule { get; init; }
+
+        [Name("Guest as default user type", "SERVER_OPTION_MANAGER_FEATURES_DEFAULT_USER_TYPE_GUEST_NAME")]
+        [ExtendedDescription("Advanced login selects guest instead of member by default", "SERVER_OPTION_MANAGER_FEATURES_DEFAULT_USER_TYPE_GUEST_DESCRIPTION")]
+        [DefaultValue(false)]
+        [StoreOptionKey("DEFAULT_USER_TYPE_GUEST")]
+        [MessagePack.Key(2)]
+        public bool DefaultUserTypeGuest { get; init; }
     }
 }
