@@ -55,7 +55,7 @@ namespace Gizmo.Server.Options
         [ExtendedDescription("Defines the number of minutes after a payment terminal payment before it can be refunded from the orders and deposits screens, zero disables the restriction", "SERVER_OPTION_INVOICING_CARD_REFUND_MIN_DELAY_MINUTES_DESCRIPTION")]
         [StoreOptionKey("CARD_REFUND_MIN_DELAY_MINUTES")]
         [Range(0, int.MaxValue)]
-        [DefaultValue(5)]
+        [DefaultValue(1)]
         [MessagePack.Key(6)]
         public int CardRefundMinDelayMinutes { get; init; }
     }
