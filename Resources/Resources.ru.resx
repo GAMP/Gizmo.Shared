@@ -370,6 +370,12 @@
   <data name="GIZMO_POLICY_SALE_PAY_LATER_NAME" xml:space="preserve"> 
     <value>Еще не оплаченные</value> 
   </data> 
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Предоставляет доступ к возврату оплат по карте (через платёжный терминал) за заказы и депозиты, не дожидаясь минимального времени после оплаты, заданного в настройках</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
+    <value>Возврат по карте без ожидания</value>
+  </data>
   <data name="GIZMO_POLICY_SALE_VIEW_DEPOSITS_DESCRIPTION" xml:space="preserve"> 
     <value>Предоставляет доступ к просмотру Депозитов, позволяя пользователю просматривать операции по депозитам на счетах клиентов.</value> 
   </data> 

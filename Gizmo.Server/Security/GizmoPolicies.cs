@@ -850,5 +850,17 @@ namespace Gizmo.Server.Security
         OrdersViewAll,
 
         #endregion
+
+        #region SALE REFUNDS
+        /// <summary>
+        /// Refund card (payment terminal) payments before the configured minimum delay permission.
+        /// </summary>
+        /// <remarks>
+        /// Not granted to any default policy set; assigned manually by the owner or administrator.
+        /// </remarks>
+        [PolicyDescription("Sale", nameof(RefundCardBeforeMinDelay), GizmoPolicyGroups.Sales, [Sale], nameof(Resources.GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME), nameof(Resources.GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION))]
+        RefundCardBeforeMinDelay,
+
+        #endregion
     }
 }

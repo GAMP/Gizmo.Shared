@@ -455,6 +455,12 @@
   <data name="GIZMO_POLICY_HOST_LAYOUT_DELETE_NAME" xml:space="preserve">
     <value>Eliminar</value>
   </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Acceso para reembolsar pagos con tarjeta (terminal de pago) de pedidos y depósitos antes de que transcurra el tiempo mínimo configurado después del pago</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
+    <value>Reembolsar pagos con tarjeta sin espera</value>
+  </data>
   <data name="GIZMO_POLICY_USER_GROUP_DESCRIPTION" xml:space="preserve">
     <value>Acceso a la sección «Grupo de usuarios».</value>
   </data>

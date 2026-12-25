@@ -370,6 +370,12 @@
   <data name="GIZMO_POLICY_SALE_PAY_LATER_NAME" xml:space="preserve"> 
     <value>Pagar depois</value> 
   </data> 
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Concede acesso para reembolsar pagamentos com cartão (terminal de pagamento) de pedidos e depósitos antes de decorrido o tempo mínimo configurado após o pagamento</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
+    <value>Reembolsar pagamentos com cartão sem espera</value>
+  </data>
   <data name="GIZMO_POLICY_SALE_VIEW_DEPOSITS_DESCRIPTION" xml:space="preserve"> 
     <value>Concede acesso para visualizar depósitos, permitindo ao usuário revisar as transações de depósito da conta do cliente.</value> 
   </data> 

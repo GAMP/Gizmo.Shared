@@ -370,6 +370,12 @@
   <data name="GIZMO_POLICY_SALE_PAY_LATER_NAME" xml:space="preserve"> 
     <value>Πληρωμή αργότερα</value> 
   </data> 
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Παρέχει πρόσβαση στην επιστροφή πληρωμών με κάρτα (μέσω τερματικού πληρωμών) παραγγελιών και καταθέσεων πριν παρέλθει ο ελάχιστος ρυθμισμένος χρόνος μετά την πληρωμή</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
+    <value>Επιστροφή πληρωμών με κάρτα χωρίς αναμονή</value>
+  </data>
   <data name="GIZMO_POLICY_SALE_VIEW_DEPOSITS_DESCRIPTION" xml:space="preserve"> 
     <value>Παρέχει πρόσβαση για την προβολή κινήσεων καταθέσεων, επιτρέποντας στον χρήστη να ελέγχει τις κινήσεις καταθέσεων του λογαριασμού πελάτη.</value> 
   </data> 

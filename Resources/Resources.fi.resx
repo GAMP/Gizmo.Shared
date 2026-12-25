@@ -162,6 +162,12 @@
   <data name="GIZMO_POLICY_HOST_LAYOUT_EDIT_NAME" xml:space="preserve"><value>Rediger</value></data>
   <data name="GIZMO_POLICY_HOST_LAYOUT_DELETE_DESCRIPTION" xml:space="preserve"><value>Giver adgang til at slette opstillinger</value></data>
   <data name="GIZMO_POLICY_HOST_LAYOUT_DELETE_NAME" xml:space="preserve"><value>Slet</value></data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Antaa oikeuden palauttaa tilausten ja talletusten korttimaksut (maksupäätteen kautta) ennen kuin määritetty vähimmäisaika maksusta on kulunut</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
+    <value>Palauta korttimaksut ilman odotusta</value>
+  </data>
   <data name="GIZMO_POLICY_USER_GROUP_DESCRIPTION" xml:space="preserve"><value>Giver adgang til brugergrupper</value></data>
   <data name="GIZMO_POLICY_USER_GROUP_NAME" xml:space="preserve"><value>Adgang</value></data>
   <data name="GIZMO_POLICY_USER_GROUP_CREATE_DESCRIPTION" xml:space="preserve"><value>Giver adgang til at oprette brugergrupper</value></data>

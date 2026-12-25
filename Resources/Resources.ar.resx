@@ -370,6 +370,12 @@
   <data name="GIZMO_POLICY_SALE_PAY_LATER_NAME" xml:space="preserve"> 
     <value>الدفع الآجل</value> 
   </data> 
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>يمنح الوصول لاسترداد مدفوعات البطاقة (عبر جهاز الدفع) للطلبات والإيداعات قبل انقضاء الحد الأدنى للمدة المحددة بعد الدفع</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
+    <value>استرداد مدفوعات البطاقة دون انتظار</value>
+  </data>
   <data name="GIZMO_POLICY_SALE_VIEW_DEPOSITS_DESCRIPTION" xml:space="preserve"> 
     <value>يمنح الوصول لعرض الإيداعات مما يتيح للمستخدم مراجعة معاملات إيداع حسابات العملاء</value> 
   </data> 

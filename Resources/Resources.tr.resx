@@ -370,6 +370,12 @@
   <data name="GIZMO_POLICY_SALE_PAY_LATER_NAME" xml:space="preserve"> 
     <value>Sonra öde</value> 
   </data> 
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Sipariş ve depozito kart ödemelerini (ödeme terminali) ödemeden sonra yapılandırılan asgari süre dolmadan iade etme erişimi sağlar</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
+    <value>Kart ödemelerini beklemeden iade et</value>
+  </data>
   <data name="GIZMO_POLICY_SALE_VIEW_DEPOSITS_DESCRIPTION" xml:space="preserve"> 
     <value>Depozitoları görüntüleme erişimi sağlar, kullanıcının müşteri hesap depozito işlemlerini incelemesine olanak tanır</value> 
   </data> 
