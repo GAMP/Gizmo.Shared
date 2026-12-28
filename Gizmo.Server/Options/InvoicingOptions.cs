@@ -58,5 +58,13 @@ namespace Gizmo.Server.Options
         [DefaultValue(1)]
         [MessagePack.Key(6)]
         public int CardRefundMinDelayMinutes { get; init; }
+
+        [Name("Refund maximum delay", "SERVER_OPTION_INVOICING_REFUND_MAX_DELAY_MINUTES_NAME")]
+        [ExtendedDescription("Defines the number of minutes after the last payment, online payments excluded, during which orders and deposits can be refunded or voided, zero disables the restriction", "SERVER_OPTION_INVOICING_REFUND_MAX_DELAY_MINUTES_DESCRIPTION")]
+        [StoreOptionKey("REFUND_MAX_DELAY_MINUTES")]
+        [Range(0, int.MaxValue)]
+        [DefaultValue(720)]
+        [MessagePack.Key(7)]
+        public int RefundMaxDelayMinutes { get; init; }
     }
 }

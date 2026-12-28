@@ -461,6 +461,12 @@
   <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
     <value>Reembolsar pagos con tarjeta sin espera</value>
   </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Otorga acceso para reembolsar y anular pedidos y depósitos después de transcurrido el tiempo máximo configurado desde el pago</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_NAME" xml:space="preserve">
+    <value>Reembolso después de vencer el plazo</value>
+  </data>
   <data name="GIZMO_POLICY_USER_GROUP_DESCRIPTION" xml:space="preserve">
     <value>Acceso a la sección «Grupo de usuarios».</value>
   </data>

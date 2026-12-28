@@ -861,6 +861,12 @@ namespace Gizmo.Server.Security
         [PolicyDescription("Sale", nameof(RefundCardBeforeMinDelay), GizmoPolicyGroups.Sales, [Sale], nameof(Resources.GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME), nameof(Resources.GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION))]
         RefundCardBeforeMinDelay,
 
+        /// <summary>
+        /// Refund and void orders and deposits after the configured maximum delay permission.
+        /// </summary>
+        [PolicyDescription("Sale", nameof(RefundAfterMaxDelay), GizmoPolicyGroups.Sales, [Sale], nameof(Resources.GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_NAME), nameof(Resources.GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_DESCRIPTION), [GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
+        RefundAfterMaxDelay,
+
         #endregion
     }
 }

@@ -376,6 +376,12 @@
   <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
     <value>Возврат по карте без ожидания</value>
   </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Предоставляет доступ к возврату и аннулированию заказов и депозитов после того, как прошло максимальное время с момента оплаты, заданное в настройках</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_NAME" xml:space="preserve">
+    <value>Возврат после истечения срока</value>
+  </data>
   <data name="GIZMO_POLICY_SALE_VIEW_DEPOSITS_DESCRIPTION" xml:space="preserve"> 
     <value>Предоставляет доступ к просмотру Депозитов, позволяя пользователю просматривать операции по депозитам на счетах клиентов.</value> 
   </data> 

@@ -376,6 +376,12 @@
   <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
     <value>استرداد مدفوعات البطاقة دون انتظار</value>
   </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>يمنح صلاحية استرداد وإلغاء الطلبات والإيداعات بعد انقضاء الحد الأقصى للمدة المحددة منذ الدفع</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_NAME" xml:space="preserve">
+    <value>الاسترداد بعد انتهاء المهلة</value>
+  </data>
   <data name="GIZMO_POLICY_SALE_VIEW_DEPOSITS_DESCRIPTION" xml:space="preserve"> 
     <value>يمنح الوصول لعرض الإيداعات مما يتيح للمستخدم مراجعة معاملات إيداع حسابات العملاء</value> 
   </data> 
