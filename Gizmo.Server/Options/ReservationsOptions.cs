@@ -229,5 +229,27 @@ namespace Gizmo.Server.Options
         {
             get;init;
         }
+
+        /// <summary>
+        /// Leaves it to the operator what happens to somebody who is sitting on a host when its reservation comes up.
+        /// </summary>
+        /// <remarks>
+        /// Off, the default: once the window of a reservation opens, anybody on its hosts who is not part of it has
+        /// their time cut at that moment and their session ended. On: neither is done; the session runs on and the
+        /// time is not cut, and it is for the operator to move the person or to add them to the reservation.
+        /// <para>
+        /// Logins by the customer on a reserved host stay blocked either way, and the time bought with a reservation
+        /// and its activation stay with the users who are part of it.
+        /// </para>
+        /// </remarks>
+        [Name("Disable session eviction", "SERVER_OPTION_RESERVATIONS_DISABLE_SESSION_EVICTION_NAME")]
+        [ExtendedDescription("Specifies if a reservation leaves the sessions running on its hosts instead of cutting their time and ending them", "SERVER_OPTION_RESERVATIONS_DISABLE_SESSION_EVICTION_DESCRIPTION")]
+        [StoreOptionKey("DISABLE_SESSION_EVICTION")]
+        [DefaultValue(false)]
+        [MessagePack.Key(21)]
+        public bool DisableSessionEviction
+        {
+            get; init;
+        }
     }
 }
