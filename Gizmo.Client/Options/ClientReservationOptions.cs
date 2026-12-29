@@ -27,5 +27,15 @@ namespace Gizmo.Client.Options
         /// </summary>
         [MessagePack.Key(2)]
         public IEnumerable<NotificationOption> Notifications { get; set; } = Enumerable.Empty<NotificationOption>();
+
+        /// <summary>
+        /// Whether a reservation leaves the sessions running on its hosts instead of ending them.
+        /// </summary>
+        /// <remarks>
+        /// Mirrors the server's reservation option of the same name. The client does nothing by it but word its
+        /// reservation texts: with this on it must not tell a customer that the session will end.
+        /// </remarks>
+        [MessagePack.Key(3)]
+        public bool DisableSessionEviction { get; set; }
     }
 }
