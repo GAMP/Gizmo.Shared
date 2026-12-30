@@ -162,6 +162,18 @@
   <data name="GIZMO_POLICY_HOST_LAYOUT_EDIT_NAME" xml:space="preserve"><value>Rediger</value></data>
   <data name="GIZMO_POLICY_HOST_LAYOUT_DELETE_DESCRIPTION" xml:space="preserve"><value>Giver adgang til at slette opstillinger</value></data>
   <data name="GIZMO_POLICY_HOST_LAYOUT_DELETE_NAME" xml:space="preserve"><value>Slet</value></data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Antaa oikeuden palauttaa tilausten ja talletusten korttimaksut (maksupäätteen kautta) ennen kuin määritetty vähimmäisaika maksusta on kulunut</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
+    <value>Palauta korttimaksut ilman odotusta</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Antaa oikeuden palauttaa ja mitätöidä tilauksia ja talletuksia, kun määritetty enimmäisaika maksusta on kulunut</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_NAME" xml:space="preserve">
+    <value>Palautus määräajan jälkeen</value>
+  </data>
   <data name="GIZMO_POLICY_USER_GROUP_DESCRIPTION" xml:space="preserve"><value>Giver adgang til brugergrupper</value></data>
   <data name="GIZMO_POLICY_USER_GROUP_NAME" xml:space="preserve"><value>Adgang</value></data>
   <data name="GIZMO_POLICY_USER_GROUP_CREATE_DESCRIPTION" xml:space="preserve"><value>Giver adgang til at oprette brugergrupper</value></data>
@@ -821,5 +833,23 @@
   </data>
   <data name="LOGIN_ROTATOR_TRANSITION_SEQUENTIAL" xml:space="preserve">
     <value>In sequence</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_NAME" xml:space="preserve">
+    <value>Tilaukset</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
+    <value>Tilaukset-valikon oikeudet.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_NAME" xml:space="preserve">
+    <value>Näytä kaikki tilaukset</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION" xml:space="preserve">
+    <value>Antaa pääsyn Tilaukset-valikkoon ja kaikkiin sen tilauksiin, myös maksettuihin.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_NAME" xml:space="preserve">
+    <value>Näytä maksetut tilaukset</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION" xml:space="preserve">
+    <value>Antaa pääsyn Tilaukset-valikkoon ja vain sen maksettuihin tilauksiin.</value>
   </data>
 </root>

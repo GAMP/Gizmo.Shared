@@ -32,5 +32,16 @@ namespace Gizmo.Server.Options
         [DefaultValue(false)]
         [MessagePack.Key(3)]
         public bool DisablePrintReceiptByDefault { get; set; }
+
+        /// <summary>
+        /// Payment method selected by default on the manager cart payment page.
+        /// </summary>
+        /// <remarks>
+        /// <see langword="null"/> selects nothing, zero selects pay later, otherwise a payment method id.
+        /// </remarks>
+        [Name("Default payment method", "SERVER_OPTION_POS_AUTOMATION_DEFAULT_PAYMENT_METHOD_NAME")]
+        [StoreOptionKey("DEFAULT_PAYMENT_METHOD")]
+        [MessagePack.Key(4)]
+        public int? DefaultPaymentMethodId { get; set; }
     }
 }

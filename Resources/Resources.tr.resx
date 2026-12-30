@@ -370,6 +370,18 @@
   <data name="GIZMO_POLICY_SALE_PAY_LATER_NAME" xml:space="preserve"> 
     <value>Sonra öde</value> 
   </data> 
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Sipariş ve depozito kart ödemelerini (ödeme terminali) ödemeden sonra yapılandırılan asgari süre dolmadan iade etme erişimi sağlar</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
+    <value>Kart ödemelerini beklemeden iade et</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Ödemeden sonra yapılandırılan azami süre geçtikten sonra siparişleri ve depozitoları iade etme ve iptal etme erişimi verir</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_NAME" xml:space="preserve">
+    <value>Süre dolduktan sonra iade</value>
+  </data>
   <data name="GIZMO_POLICY_SALE_VIEW_DEPOSITS_DESCRIPTION" xml:space="preserve"> 
     <value>Depozitoları görüntüleme erişimi sağlar, kullanıcının müşteri hesap depozito işlemlerini incelemesine olanak tanır</value> 
   </data> 
@@ -2287,5 +2299,23 @@
   </data>
   <data name="LOGIN_ROTATOR_TRANSITION_SEQUENTIAL" xml:space="preserve">
     <value>In sequence</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_NAME" xml:space="preserve">
+    <value>Siparişler</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
+    <value>Siparişler menüsü için izinler.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_NAME" xml:space="preserve">
+    <value>Tüm siparişleri görüntüle</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION" xml:space="preserve">
+    <value>Siparişler menüsüne ve ödenmiş olanlar dahil içindeki tüm siparişlere erişim sağlar.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_NAME" xml:space="preserve">
+    <value>Ödenmiş siparişleri görüntüle</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION" xml:space="preserve">
+    <value>Siparişler menüsüne ve yalnızca içindeki ödenmiş siparişlere erişim sağlar.</value>
   </data>
 </root>

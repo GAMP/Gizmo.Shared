@@ -145,5 +145,11 @@ namespace Gizmo.Server.Security
         [Name("", nameof(Resources.GIZMO_POLICY_GROUP_PRODUCT_GROUPS_NAME))]
         [ExtendedDescription("", nameof(Resources.GIZMO_POLICY_GROUP_PRODUCT_GROUPS_DESCRIPTION))]
         ProductGroups,
+
+        // no root policy, viewing all orders and viewing paid orders are separate checkboxes
+        [PolicyGroup()]
+        [Name("", nameof(Resources.GIZMO_POLICY_GROUP_ORDERS_NAME))]
+        [ExtendedDescription("", nameof(Resources.GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION))]
+        Orders,
     }
 }

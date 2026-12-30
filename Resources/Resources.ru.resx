@@ -370,6 +370,18 @@
   <data name="GIZMO_POLICY_SALE_PAY_LATER_NAME" xml:space="preserve"> 
     <value>Еще не оплаченные</value> 
   </data> 
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Предоставляет доступ к возврату оплат по карте (через платёжный терминал) за заказы и депозиты, не дожидаясь минимального времени после оплаты, заданного в настройках</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
+    <value>Возврат по карте без ожидания</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Предоставляет доступ к возврату и аннулированию заказов и депозитов после того, как прошло максимальное время с момента оплаты, заданное в настройках</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_NAME" xml:space="preserve">
+    <value>Возврат после истечения срока</value>
+  </data>
   <data name="GIZMO_POLICY_SALE_VIEW_DEPOSITS_DESCRIPTION" xml:space="preserve"> 
     <value>Предоставляет доступ к просмотру Депозитов, позволяя пользователю просматривать операции по депозитам на счетах клиентов.</value> 
   </data> 
@@ -407,10 +419,10 @@
     <value>Аннулирование счетов за закрытую смену</value> 
   </data> 
   <data name="GIZMO_POLICY_SALE_VOID_DEPOSIT_DESCRIPTION" xml:space="preserve"> 
-    <value>Предоставляет доступ к отменённым депозитам, позволяя пользователю отменять или обращать вспять операции по депозитам.</value> 
+    <value>Предоставляет доступ к аннулированным депозитам, позволяя пользователю аннулировать или обращать вспять операции по депозитам.</value> 
   </data> 
   <data name="GIZMO_POLICY_SALE_VOID_DEPOSIT_NAME" xml:space="preserve"> 
-    <value>Отмена депозита</value> 
+    <value>Аннулирование депозита</value> 
   </data> 
   <data name="GIZMO_POLICY_SALE_VOID_INVOICE_DESCRIPTION" xml:space="preserve"> 
     <value>Предоставляет доступ к аннулированным счетам, позволяя пользователю отменять или аннулировать выставленные счета.</value> 
@@ -492,6 +504,12 @@
   </data> 
   <data name="GIZMO_POLICY_STOCK_VIEW_TRANSACTIONS_NAME" xml:space="preserve"> 
     <value>Просмотр транзакций</value> 
+  </data> 
+  <data name="GIZMO_POLICY_USER_ACCESS_VERIFICATION_CODES_DESCRIPTION" xml:space="preserve"> 
+    <value>Предоставляет доступ к вкладке "Коды подтверждения", позволяя пользователю просматривать недавно отправленные коды подтверждения.</value> 
+  </data> 
+  <data name="GIZMO_POLICY_USER_ACCESS_VERIFICATION_CODES_NAME" xml:space="preserve"> 
+    <value>Доступ к вкладке "Коды подтверждения"</value> 
   </data> 
   <data name="GIZMO_POLICY_USER_BAN_DESCRIPTION" xml:space="preserve"> 
     <value>Предоставляет доступ к забанению пользователей, позволяя пользователю ограничить доступ к учетной записи для определенных пользователей.</value> 
@@ -2253,5 +2271,23 @@
   </data>
   <data name="LOGIN_ROTATOR_TRANSITION_SEQUENTIAL" xml:space="preserve">
     <value>По очереди</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_NAME" xml:space="preserve">
+    <value>Заказы</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
+    <value>Права на раздел меню «Заказы».</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_NAME" xml:space="preserve">
+    <value>Просмотр всех заказов</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION" xml:space="preserve">
+    <value>Предоставляет доступ к разделу меню «Заказы» и ко всем заказам в нём, включая оплаченные.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_NAME" xml:space="preserve">
+    <value>Просмотр оплаченных заказов</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION" xml:space="preserve">
+    <value>Предоставляет доступ к разделу меню «Заказы» и только к оплаченным заказам в нём.</value>
   </data>
 </root>

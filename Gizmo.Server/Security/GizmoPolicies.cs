@@ -82,7 +82,7 @@ namespace Gizmo.Server.Security
         /// <summary>
         /// Sale withdraw permission.
         /// </summary>
-        [PolicyDescription("Sale", "Withdraw", GizmoPolicyGroups.Sales, [Sale], nameof(Resources.GIZMO_POLICY_SALE_WITHDRAW_NAME), nameof(Resources.GIZMO_POLICY_SALE_WITHDRAW_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
+        [PolicyDescription("Sale", "Withdraw", GizmoPolicyGroups.Sales, [Sale], nameof(Resources.GIZMO_POLICY_SALE_WITHDRAW_NAME), nameof(Resources.GIZMO_POLICY_SALE_WITHDRAW_DESCRIPTION), [GizmoPolicySet.Owner])]
         Withdraw,
 
         /// <summary>
@@ -280,7 +280,7 @@ namespace Gizmo.Server.Security
         /// <summary>
         /// Stock adjustment (current register).
         /// </summary>
-        [PolicyDescription("Stock", "Adjustment", GizmoPolicyGroups.Stock, [Stock], nameof(Resources.GIZMO_POLICY_STOCK_ADJUSTMENT_GLOBAL_NAME), nameof(Resources.GIZMO_POLICY_STOCK_ADJUSTMENT_GLOBAL_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
+        [PolicyDescription("Stock", "Adjustment", GizmoPolicyGroups.Stock, [Stock], nameof(Resources.GIZMO_POLICY_STOCK_ADJUSTMENT_NAME), nameof(Resources.GIZMO_POLICY_STOCK_ADJUSTMENT_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
         StockAdjustment,
 
         /// <summary>
@@ -529,6 +529,13 @@ namespace Gizmo.Server.Security
         /// </summary>
         [PolicyDescription("User", "AccessStats", GizmoPolicyGroups.User, nameof(Resources.GIZMO_POLICY_USER_VIEW_STATS_NAME), nameof(Resources.GIZMO_POLICY_USER_VIEW_STATS_DESCRIPTION), [GizmoPolicySet.Manager, GizmoPolicySet.Marketer, GizmoPolicySet.Owner])]
         UserAccessStats,
+
+        /// <summary>
+        /// Access verification codes tab permission.
+        /// </summary>
+        [PolicyDescription("User", "AccessVerificationCodes", GizmoPolicyGroups.User, nameof(Resources.GIZMO_POLICY_USER_ACCESS_VERIFICATION_CODES_NAME), nameof(Resources.GIZMO_POLICY_USER_ACCESS_VERIFICATION_CODES_DESCRIPTION),
+            [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Technician, GizmoPolicySet.Marketer, GizmoPolicySet.Owner])]
+        UserAccessVerificationCodes,
 
         #endregion
 
@@ -825,6 +832,40 @@ namespace Gizmo.Server.Security
 
         [PolicyDescription("ProductGroups", "Delete", GizmoPolicyGroups.ProductGroups, [ProductGroups], nameof(Resources.GIZMO_POLICY_PRODUCT_GROUPS_DELETE_NAME), nameof(Resources.GIZMO_POLICY_PRODUCT_GROUPS_DELETE_DESCRIPTION), [GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
         ProductGroupsDelete,
+
+        #endregion
+
+        #region ORDERS
+
+        /// <summary>
+        /// View paid orders in the orders menu permission.
+        /// </summary>
+        [PolicyDescription("Orders", "ViewPaid", GizmoPolicyGroups.Orders, nameof(Resources.GIZMO_POLICY_ORDERS_VIEW_PAID_NAME), nameof(Resources.GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
+        OrdersViewPaid,
+
+        /// <summary>
+        /// View all orders in the orders menu permission.
+        /// </summary>
+        [PolicyDescription("Orders", "ViewAll", GizmoPolicyGroups.Orders, nameof(Resources.GIZMO_POLICY_ORDERS_VIEW_ALL_NAME), nameof(Resources.GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION), [GizmoPolicySet.Cashier, GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
+        OrdersViewAll,
+
+        #endregion
+
+        #region SALE REFUNDS
+        /// <summary>
+        /// Refund card (payment terminal) payments before the configured minimum delay permission.
+        /// </summary>
+        /// <remarks>
+        /// Not granted to any default policy set; assigned manually by the owner or administrator.
+        /// </remarks>
+        [PolicyDescription("Sale", nameof(RefundCardBeforeMinDelay), GizmoPolicyGroups.Sales, [Sale], nameof(Resources.GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME), nameof(Resources.GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION))]
+        RefundCardBeforeMinDelay,
+
+        /// <summary>
+        /// Refund and void orders and deposits after the configured maximum delay permission.
+        /// </summary>
+        [PolicyDescription("Sale", nameof(RefundAfterMaxDelay), GizmoPolicyGroups.Sales, [Sale], nameof(Resources.GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_NAME), nameof(Resources.GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_DESCRIPTION), [GizmoPolicySet.Manager, GizmoPolicySet.Owner])]
+        RefundAfterMaxDelay,
 
         #endregion
     }

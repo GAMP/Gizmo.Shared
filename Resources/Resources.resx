@@ -455,6 +455,18 @@
   <data name="GIZMO_POLICY_HOST_LAYOUT_DELETE_NAME" xml:space="preserve">
     <value>Delete</value>
   </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Grants access to refund payment terminal (card) payments of orders and deposits before the configured minimum delay after the payment has passed</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
+    <value>Refund card payments without delay</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Grants access to refund and void orders and deposits after the configured maximum time since the payment has passed</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_NAME" xml:space="preserve">
+    <value>Refund after the period has expired</value>
+  </data>
   <data name="GIZMO_POLICY_USER_GROUP_DESCRIPTION" xml:space="preserve">
     <value>Grant access to user groups</value>
   </data>
@@ -943,6 +955,12 @@
   </data>
   <data name="GIZMO_POLICY_STOCK_VIEW_TRANSACTIONS_NAME" xml:space="preserve">
     <value>View transactions</value>
+  </data>
+  <data name="GIZMO_POLICY_USER_ACCESS_VERIFICATION_CODES_DESCRIPTION" xml:space="preserve">
+    <value>Grants access to the verification codes tab enabling the user to view recently dispatched verification codes</value>
+  </data>
+  <data name="GIZMO_POLICY_USER_ACCESS_VERIFICATION_CODES_NAME" xml:space="preserve">
+    <value>Access verification codes tab</value>
   </data>
   <data name="GIZMO_POLICY_USER_BAN_DESCRIPTION" xml:space="preserve">
     <value>Grants access to ban users enabling the user to restrict account access for specific users</value>
@@ -1931,5 +1949,23 @@
   </data>
   <data name="LOGIN_ROTATOR_TRANSITION_SEQUENTIAL" xml:space="preserve">
     <value>In sequence</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_NAME" xml:space="preserve">
+    <value>Orders</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
+    <value>Permissions for the Orders menu.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_NAME" xml:space="preserve">
+    <value>View all orders</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION" xml:space="preserve">
+    <value>Grants access to the Orders menu and to all orders in it, including paid orders.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_NAME" xml:space="preserve">
+    <value>View paid orders</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION" xml:space="preserve">
+    <value>Grants access to the Orders menu and only to paid orders in it.</value>
   </data>
 </root>

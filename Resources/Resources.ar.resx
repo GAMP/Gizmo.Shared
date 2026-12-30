@@ -370,6 +370,18 @@
   <data name="GIZMO_POLICY_SALE_PAY_LATER_NAME" xml:space="preserve"> 
     <value>الدفع الآجل</value> 
   </data> 
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>يمنح الوصول لاسترداد مدفوعات البطاقة (عبر جهاز الدفع) للطلبات والإيداعات قبل انقضاء الحد الأدنى للمدة المحددة بعد الدفع</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
+    <value>استرداد مدفوعات البطاقة دون انتظار</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>يمنح صلاحية استرداد وإلغاء الطلبات والإيداعات بعد انقضاء الحد الأقصى للمدة المحددة منذ الدفع</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_NAME" xml:space="preserve">
+    <value>الاسترداد بعد انتهاء المهلة</value>
+  </data>
   <data name="GIZMO_POLICY_SALE_VIEW_DEPOSITS_DESCRIPTION" xml:space="preserve"> 
     <value>يمنح الوصول لعرض الإيداعات مما يتيح للمستخدم مراجعة معاملات إيداع حسابات العملاء</value> 
   </data> 
@@ -2253,5 +2265,23 @@
   </data>
   <data name="LOGIN_ROTATOR_TRANSITION_SEQUENTIAL" xml:space="preserve">
     <value>In sequence</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_NAME" xml:space="preserve">
+    <value>الطلبات</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
+    <value>أذونات قائمة الطلبات.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_NAME" xml:space="preserve">
+    <value>عرض جميع الطلبات</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION" xml:space="preserve">
+    <value>يمنح الوصول إلى قائمة الطلبات وإلى جميع الطلبات فيها، بما في ذلك الطلبات المدفوعة.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_NAME" xml:space="preserve">
+    <value>عرض الطلبات المدفوعة</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION" xml:space="preserve">
+    <value>يمنح الوصول إلى قائمة الطلبات وإلى الطلبات المدفوعة فقط فيها.</value>
   </data>
 </root>

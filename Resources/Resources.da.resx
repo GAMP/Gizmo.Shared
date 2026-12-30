@@ -162,6 +162,18 @@
   <data name="GIZMO_POLICY_HOST_LAYOUT_EDIT_NAME" xml:space="preserve"><value>Rediger</value></data>
   <data name="GIZMO_POLICY_HOST_LAYOUT_DELETE_DESCRIPTION" xml:space="preserve"><value>Giver adgang til at slette opstillinger</value></data>
   <data name="GIZMO_POLICY_HOST_LAYOUT_DELETE_NAME" xml:space="preserve"><value>Slet</value></data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Giver adgang til at refundere kortbetalinger (via betalingsterminal) for ordrer og indbetalinger, før den konfigurerede minimumstid efter betalingen er gået</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_CARD_BEFORE_MIN_DELAY_NAME" xml:space="preserve">
+    <value>Refunder kortbetalinger uden ventetid</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_DESCRIPTION" xml:space="preserve">
+    <value>Giver adgang til at refundere og annullere ordrer og indbetalinger, efter at den konfigurerede maksimale tid siden betalingen er gået</value>
+  </data>
+  <data name="GIZMO_POLICY_SALE_REFUND_AFTER_MAX_DELAY_NAME" xml:space="preserve">
+    <value>Refusion efter fristens udløb</value>
+  </data>
   <data name="GIZMO_POLICY_USER_GROUP_DESCRIPTION" xml:space="preserve"><value>Giver adgang til brugergrupper</value></data>
   <data name="GIZMO_POLICY_USER_GROUP_NAME" xml:space="preserve"><value>Adgang</value></data>
   <data name="GIZMO_POLICY_USER_GROUP_CREATE_DESCRIPTION" xml:space="preserve"><value>Giver adgang til at oprette brugergrupper</value></data>
@@ -821,5 +833,23 @@
   </data>
   <data name="LOGIN_ROTATOR_TRANSITION_SEQUENTIAL" xml:space="preserve">
     <value>In sequence</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_NAME" xml:space="preserve">
+    <value>Ordrer</value>
+  </data>
+  <data name="GIZMO_POLICY_GROUP_ORDERS_DESCRIPTION" xml:space="preserve">
+    <value>Tilladelser til menuen Ordrer.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_NAME" xml:space="preserve">
+    <value>Se alle ordrer</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_ALL_DESCRIPTION" xml:space="preserve">
+    <value>Giver adgang til menuen Ordrer og til alle ordrer i den, inklusive betalte ordrer.</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_NAME" xml:space="preserve">
+    <value>Se betalte ordrer</value>
+  </data>
+  <data name="GIZMO_POLICY_ORDERS_VIEW_PAID_DESCRIPTION" xml:space="preserve">
+    <value>Giver adgang til menuen Ordrer og kun til betalte ordrer i den.</value>
   </data>
 </root>
